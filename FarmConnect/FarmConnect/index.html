@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌽FarmConnect</title>
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        /* Basic Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+
+        .modal-content {
+            background-color: #fefefe;
+            margin: 15% auto;
+            padding: 20px;
+            border: 1px solid #888;
+            width: 30%;
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: black;
+            text-decoration: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">🌽FarmConnect</a>
+        <nav class="navbar">
+            <a href="#home">home</a>
+            <a href="#features">features</a>
+            <a href="#categories">categories</a>
+            <a href="#products">products</a>
+            <a href="#about">Team</a>
+            <a href="./signin.html">Sign in/up</a>
+        </nav>
+        <div class="icons">
+            <div class="fas fa-bars" id="menu-btn"></div>
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+            <div class="fas fa-user" id="login-btn"></div>
+        </div>
+        <form action="" class="search-form">
+            <input type="search" id="search-box" placeholder="search here..." />
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+        <div class="shopping-cart">
+            <div id="cartItemsContainer"></div>
+            <div class="total" id="totalAmount">Total: $0.00</div>
+            <a href="payments.html" class="btn">checkout</a>
+        </div>
+    </header>
+    <section class="home" id="home">
+        <div class="content">
+            <h3 style="text-decoration: underline; text-decoration-color:yellow ;">Direct Farm-to-Table Marketplace</h3>
+            <p>Connect directly with local farmers to get fresh, high-quality produce at fair prices. No middlemen. No markups. Just honest farm-to-table commerce.</p>
+            <a href="#products" class="btn">shop now</a>
+        </div>
+    </section>
+    <section class="features" id="features">
+        <h1 class="heading" style="text-decoration: underline; text-decoration-color: yellow ;">Why Choose FarmConnect?</h1>
+        <div class="box-container">
+            <div class="box">
+                <div class="money" style="font-size: 5rem;">💰</div>
+                <h3>Fair Prices</h3>
+                <p>Farmers set their own prices without middlemen taking a cut, ensuring better income for them and better value for you.</p>
+            </div>
+            <div class="box">
+                <div class="carrot" style="font-size: 5rem;">🥕</div>
+                <h3>Fresh Produce</h3>
+                <p>Get the freshest seasonal produce directly from farms to your table, harvested at peak ripeness.</p>
+            </div>
+            <div class="box">
+                <div class="practise" style="font-size: 5rem;">🌿</div>
+                <h3>Sustainable Practices</h3>
+                <p>Support farmers who use sustainable farming methods and reduce the carbon footprint of your food.</p>
+            </div>
+        </div>
+    </section>
+    <section class="categories" id="categories">
+        <h1 class="heading" style="text-decoration: underline; text-decoration-color: yellow ;">Product Categories</h1>
+        <div class="box-container">
+            <div class="box">
+                <img src="https://raw.githubusercontent.com/STRIDER1512/FarmBuddy/main/FarmBuddy/images/randy-fath-5aJVJvJ9rG8-unsplash.jpg" alt="" />
+                <h3>vegetables</h3>
+                <p>organically harvested veggies</p>
+            </div>
+            <div class="box">
+                <img src="https://raw.githubusercontent.com/STRIDER1512/FarmBuddy/main/FarmBuddy/images/Fruits.jpg" alt="" />
+                <h3>fresh fruits</h3>
+                <p>naturally produced fruits</p>
+            </div>
+            <div class="box">
+                <img src="https://raw.githubusercontent.com/STRIDER1512/FarmBuddy/main/FarmBuddy/images/Diary%20Products.jpg" alt="" />
+                <h3>dairy products</h3>
+                <p>freshly made dairy products without preservatives</p>
+            </div>
+        </div>
+    </section>
+    <section class="products" id="products">
+        <h1 class="heading" style="text-decoration: underline; text-decoration-color: yellow ;">Our Products</h1>
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="honey.jpg" alt="" />
+                    <h3>Organic Honey</h3>
+                    <div class="price">Busy Bee Apiary 250RS/jar <br /> In stock: 24 jars</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="tomato.jpg" alt="" />
+                    <h3>Organic Tomatoes</h3>
+                    <div class="price">Sunshine Valley Farm <br /> 30Rs/kg <br /> In stock: 38kgs</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="cabbage.jpg" alt="" />
+                    <h3>Fresh Cabbage</h3>
+                    <div class="price">Geervan's Cabbage Farms 60Rs/kg In stock: 38kgs</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+        </div>
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="eggs.jpg" alt="" />
+                    <h3>Eggs</h3>
+                    <div class="price">Happy Hen Homestead 80RS/dozen<br /> In stock: 32 dozen</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="carrot.jpg" alt="" />
+                    <h3>fresh carrot</h3>
+                    <div class="price">Golden Fields Farm <br /> 45Rs/kg<br /> In stock: 120kgs</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                <div class="swiper-slide box">
+                    <img src="apples.jpg" alt="" />
+                    <h3>Apples</h3>
+                    <div class="price">Green Pastures Ranch 300RS/packet <br/> In stock: Limited</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <h1 class="heading" style="text-decoration: underline; text-decoration-color: yellow ;">Our Team</h1>
+        <div class="swiper about-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <h2>G Sai Vaishnavi</h2>
+                    <p>Being a techy is awesome, but also very demure</p>
+                    <!-- <a href="#">Name</a> -->
+                </div>
+                <div class="swiper-slide box">
+                    <h2>G Satya Manikanta</h2>
+                    <p>"Technology is best when it brings people together.</p>
+                    <!-- <a href="#">Name2</a> -->
+                </div>
+                <div class="swiper-slide box">
+                    <h2>B Charu Haasini</h2>
+                    <p>"The greatest danger for most of us is not that our aim is too high and we miss it, but that it is too low and we reach it."</p>
+                    <!-- <a href="#">Name3</a> -->
+                </div>
+                <div class="swiper-slide box">
+                    <h2>V Sushant</h2>
+                    <p>"Technology is nothing. What's important is that you have a faith in people, that they're basically good and smart, and if you give them tools, they'll do wonderful things with them."</p>
+                    <!-- <a href="#">Name4</a> -->
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>🌽FarmConnect</h3>
+                <p>From our farm to your home without any intermediaries</p>
+                <div class="share">
+                    <a href="mailto: farmconnect@gmail.com" class="fas fa-envelope"></a>
+                    <a href="+918074792322" class="fas fa-phone"></a>
+                    <div>
+                    </div>
+                </div>
+            </div>
+            <div class="box">
+                <h3>quick links</h3>
+                <a href="#home" class="links"><i class="fas fa-arrow-right"></i> home</a>
+                <a href="#features" class="links"><i class="fas fa-arrow-right"></i> features</a>
+                <a href="#categories" class="links"><i class="fas fa-arrow-right"></i> categories</a>
+                <a href="#products" class="links"><i class="fas fa-arrow-right"></i> products</a>
+                <a href="#learn" class="links"><i class="fas fa-arrow-right"></i> Learn</a>
+                <a href="#about" class="links"><i class="fas fa-arrow-right"></i> Team</a>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger intent="WELCOME" chat-title="🌽FarmConnect" agent-id="e1f83922-37a6-488b-9c06-b8cc656319b3" language-code="en"></df-messenger>
+    <script>// Initialize an empty cart array
+      let cart =[];
+      
+      // Function to add an item to the cart
+      function addItemToCart(productName, price) {
+        // Check if the item is already in the cart
+        const existingItemIndex = cart.findIndex(item => item.name === productName);
+      
+        if (existingItemIndex > -1) {
+          // If the item exists, increase its quantity
+          cart[existingItemIndex].quantity += 1;
+        } else {
+          // Otherwise, add the new item to the cart
+          cart.push({
+            name: productName,
+            price: price,
+            quantity: 1
+          });
+        }
+      
+        // Update the cart display and total amount
+        updateCartDisplay();
+      }
+      
+      // Function to update the cart display
+      function updateCartDisplay() {
+        const cartItemsContainer = document.getElementById('cartItemsContainer');
+        const totalAmountContainer = document.getElementById('totalAmount');
+      
+        // Clear the existing cart display
+        cartItemsContainer.innerHTML = '';
+      
+        // Display the cart items
+        let totalAmount = 0;
+        cart.forEach(item => {
+          const itemHTML = `
+                  <div class="cart-item">
+                      <span>${item.name}</span>
+                      <span>$${item.price} x ${item.quantity}</span>
+                  </div>
+              `;
+          cartItemsContainer.innerHTML += itemHTML;
+          totalAmount += item.price * item.quantity;
+        });
+      
+        // Display the total amount
+        totalAmountContainer.textContent = `Total: ₹${totalAmount.toFixed(2)}`;
+      }
+      
+      // Add event listeners to the "Add to Cart" buttons
+      const addToCartButtons = document.querySelectorAll('.products .btn'); // More specific selector
+      addToCartButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          event.preventDefault();
+          // Get the product name and price from the button's parent elements
+          const productCard = button.closest('.swiper-slide');
+          const productName = productCard.querySelector('h3').textContent;
+          const priceString = productCard.querySelector('.price').textContent;
+      
+          // Extract the numeric price from the price string
+          const priceMatch = priceString.match(/[\d.]+/); // Match any digits or decimal points
+          const price = parseFloat(priceMatch ? priceMatch[0] : 0); // Parse the matched value or default to 0
+      
+          // Add the item to the cart
+          addItemToCart(productName, price);
+        });
+      });
+      
+      // ... (rest of your JavaScript code) ...</script>
+</body>
+
+</html>
